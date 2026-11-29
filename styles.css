@@ -253,3 +253,51 @@ section[id]{scroll-margin-top:86px}
 }
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+
+/* Follow the operating system appearance automatically. */
+:root{color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#101722;--bg-2:#151f2e;--surface:#1b2738;
+    --navy:#edf3ff;--text:#dce5f3;--muted:#aabbd1;
+    --line:#34445b;--blue:#83b2ff;--blue-2:#93bdff;
+    --blue-soft:#233957;--shadow:0 14px 38px rgba(0,0,0,.24);
+  }
+  .section-bg,.activity-section,.publications-section,.skills-section{background:var(--bg)}
+  .section-tint{background:var(--bg-2)}
+  .section-blue{background:#182436}
+  .site-header{background:#131d2b;border-color:var(--line);box-shadow:var(--shadow)}
+  .main-nav a{color:var(--text)}
+  .main-nav a:hover,.main-nav a.active{color:var(--blue)}
+  .institution,.mobile-menu,.profile-badges span,.connect-divider button,
+  .status-card,.activity-card,.education-card,.publication-card,.white-panel,
+  .research-card,.info-card,.skill-card,.connect-panel{background:var(--surface)}
+  .institution em,.profile-badges span,.mini-label,.pipeline-head,
+  .info-card h4,.education-card span{color:var(--muted)}
+  .hero-copy p,.hero-copy strong{color:var(--text)}
+  .portrait-circle{background:var(--line)}
+  .connect-divider{background:linear-gradient(to bottom,var(--bg) 50%,var(--bg-2) 50%);border-color:var(--line)}
+  .connect-divider button{border-color:var(--line)}
+  .pipeline-node i{border-color:#344b70;background:#638bd0}
+  .pipeline-node.done i{background:var(--blue);border-color:#344b70}
+  .pipeline-node.active i{background:var(--surface);border-color:var(--blue)}
+  .pipeline-line{background:var(--line)}
+  .pipeline-line.done{background:var(--blue)}
+  .pipeline-line.active{background:linear-gradient(to right,var(--blue) 50%,var(--line) 50%)}
+  .card-number{color:var(--surface)}
+  .card-foot span{background:var(--blue-soft);color:#b9d3ff}
+  .publication-card a:hover{background:#25354b}
+  .activity-grid i,.activity-foot i{border-color:var(--line)}
+  .activity-grid i,.activity-foot .l0{background:#243247}
+  .activity-grid i.l1,.activity-foot .l1{background:#304e78}
+  .activity-grid i.l2,.activity-foot .l2{background:#426fae}
+  .activity-grid i.l3,.activity-foot .l3{background:#6095e5}
+  .activity-grid i.l4,.activity-foot .l4{background:#91baff}
+  .skill-icon{color:#b49aff}
+  .site-footer,.connect-button{background:#0b1220}
+  .footer-badges span{background:#22334c;color:var(--text)}
+  .top-button,.skip-link{background:#245cbd;color:#fff}
+  ::selection{background:#385c91;color:#fff}
+  :focus-visible{outline-color:var(--blue)}
+}
